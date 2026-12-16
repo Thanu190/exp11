@@ -1,4 +1,4 @@
 npm install express express-session
 
-admin  
-1234
+Username: admin
+Password: 1234
